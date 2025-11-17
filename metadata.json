@@ -1,0 +1,5 @@
+{
+  "name": "Mẫu sổ theo dõi tiểu học",
+  "description": "A digital interface to view and manage student evaluation records, mimicking a traditional Vietnamese school logbook.",
+  "requestFramePermissions": []
+}
